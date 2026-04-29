@@ -1,7 +1,0 @@
-{
-    "latitude": "C:/Users/vikto/Desktop/Skola/Andra Kurser/D7015B - Industrial AI and eMaintenence/Assignment 4/Data 2/2024-12-10 10-00-00 (1)/GPS.latitude.csv",
-    "longitude": "C:/Users/vikto/Desktop/Skola/Andra Kurser/D7015B - Industrial AI and eMaintenence/Assignment 4/Data 2/2024-12-10 10-00-00 (1)/GPS.longitude.csv",
-    "vibration1": "C:/Users/vikto/Desktop/Skola/Andra Kurser/D7015B - Industrial AI and eMaintenence/Assignment 4/Data 2/2024-12-10 10-00-00 (1)/CH1_ACCEL1Z1.csv",
-    "vibration2": "C:/Users/vikto/Desktop/Skola/Andra Kurser/D7015B - Industrial AI and eMaintenence/Assignment 4/Data 2/2024-12-10 10-00-00 (1)/CH2_ACCEL1Z2.csv",
-    "speed": "C:/Users/vikto/Desktop/Skola/Andra Kurser/D7015B - Industrial AI and eMaintenence/Assignment 4/Data 2/2024-12-10 10-00-00 (1)/GPS.speed.csv"
-}

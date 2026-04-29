@@ -1,0 +1,10 @@
+# Ignore unwanted data folders
+Data 1/
+Data 2/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
